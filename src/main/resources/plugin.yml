@@ -1,0 +1,11 @@
+name: ChallengeWheel
+version: 1.0.0
+main: com.example.challengewheel.ChallengeWheelPlugin
+api-version: "1.21"
+commands:
+  wheelsetup:
+    description: Build spawn fountain, villager shop, and wheel station
+    permission: challengewheel.admin
+  wheeltest:
+    description: Spin a random challenge now
+    permission: challengewheel.use
